@@ -1,0 +1,23 @@
+--- RESULTS: shallow_model with 2 neurons ---
+
+==================================================
+ COARSE SCAN METRICS — Single Run: shallow_model_2
+==================================================
+Metric                    |           Value
+--------------------------------------------------
+Est. Critical Temp (Tc)   |          2.1125
+Coarse Scan Quality       |          1.0216
+Isolation Score           |          6.1297
+Number of Peaks           |               6
+Dynamic Range (%)         |         34.4472
+Left Valley Acc (%)       |         77.6689
+Right Valley Acc (%)      |         64.8483
+==================================================
+
+
+==================================================
+ FINE SCAN METRICS — Single Run: shallow_model_2
+==================================================
+Metric                    |           Value
+--------------------------------------------------
+No valid parabolic fit available.

@@ -1,0 +1,27 @@
+--- RESULTS: shallow_model with 4 neurons ---
+
+==================================================
+ COARSE SCAN METRICS — Single Run: shallow_model_4
+==================================================
+Metric                    |           Value
+--------------------------------------------------
+Est. Critical Temp (Tc)   |          2.3125
+Coarse Scan Quality       |          1.6249
+Isolation Score           |          4.8748
+Number of Peaks           |               3
+Dynamic Range (%)         |         18.6371
+Left Valley Acc (%)       |         91.0947
+Right Valley Acc (%)      |         80.6584
+==================================================
+
+
+==================================================
+ FINE SCAN METRICS — Single Run: shallow_model_4
+==================================================
+Metric                    |           Value
+--------------------------------------------------
+Est. Critical Temp (Tc)   |          2.3116
+Curvature                 |        150.2133
+Normalized Score          |         15.4088
+Sigma Tc                  |          0.0816
+==================================================

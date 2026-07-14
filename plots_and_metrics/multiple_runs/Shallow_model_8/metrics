@@ -1,0 +1,27 @@
+--- RESULTS MULTIPLE RUNS: shallow_model with 8 neurons ---
+
+=======================================================
+ COARSE SCAN METRICS — Repeated Runs: shallow8
+ Total valid runs: 10
+=======================================================
+Metric                    |       Mean |    Std Dev
+-------------------------------------------------------
+Est. Critical Temp (Tc)   |     2.3025 |     0.0316
+Coarse Scan Quality       |     5.3496 |     2.1210
+Isolation Score           |     7.6958 |     1.6252
+Number of Peaks           |       1.60 |       0.52
+Dynamic Range (%)         |    14.7850 |     1.2405
+=======================================================
+
+
+=======================================================
+ FINE SCAN METRICS — Repeated Runs: shallow8
+ Total valid runs: 10
+=======================================================
+Metric                    |       Mean |    Std Dev
+-------------------------------------------------------
+Est. Critical Temp (Tc)   |     2.3112 |     0.0188
+Curvature                 |   116.3762 |    35.6117
+Normalized Score          |    14.8258 |     3.9568
+Sigma Tc                  |     0.0966 |     0.0190
+=======================================================

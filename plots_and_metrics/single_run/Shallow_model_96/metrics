@@ -1,0 +1,27 @@
+--- RESULTS: shallow_model with 96 neurons ---
+
+==================================================
+ COARSE SCAN METRICS — Single Run: shallow_model_96
+==================================================
+Metric                    |           Value
+--------------------------------------------------
+Est. Critical Temp (Tc)   |          2.3125
+Coarse Scan Quality       |         13.5090
+Isolation Score           |         13.5090
+Number of Peaks           |               1
+Dynamic Range (%)         |         13.7373
+Left Valley Acc (%)       |         85.5582
+Right Valley Acc (%)      |         88.7419
+==================================================
+
+
+==================================================
+ FINE SCAN METRICS — Single Run: shallow_model_96
+==================================================
+Metric                    |           Value
+--------------------------------------------------
+Est. Critical Temp (Tc)   |          2.3135
+Curvature                 |         91.9885
+Normalized Score          |         16.7982
+Sigma Tc                  |          0.1043
+==================================================

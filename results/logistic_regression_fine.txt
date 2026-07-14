@@ -1,0 +1,45 @@
+# ============================================================
+# Confusion Scheme — Risultati
+# Data e ora: 2026-06-19 16:27:55
+# ============================================================
+#
+# --- Parametri del modello ---
+# model:              log_regression
+# optimizer:          Adam
+# learning_rate:      0.0003
+# weight_decay:       1e-06
+# batch_size:         128
+# loss:               BCEWithLogitsLoss
+# early_stopping:     patience=15
+#
+# --- Parametri del dataset ---
+# L:                  40
+# T_min:              0.4
+# T_max:              4.05
+# n_temperatures:     74
+# samples_per_T:      1000
+# total_samples:      74000
+# train_samples:      51800
+# val_samples:        11100
+# test_samples:       11100
+#
+# --- Parametri del confusion scheme ---
+# scan:               fine
+# guess_Tc:           2.425
+# fine_window:        0.3
+# n_confusion_points: 12
+#
+# --- Dati ---
+# guess_Tc    accuracy(%)
+  2.1250      36.7188
+  2.1750      49.4731
+  2.2250      49.6185
+  2.2750      64.7802
+  2.3250      66.1791
+  2.3750      65.1799
+  2.4250      65.2707
+  2.4750      66.0701
+  2.5250      65.3706
+  2.5750      67.4691
+  2.6250      66.2700
+  2.6750      67.3964

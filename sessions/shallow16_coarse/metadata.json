@@ -1,0 +1,12 @@
+{
+  "scan": "coarse",
+  "model_name": "shallow_model_16",
+  "L": 40,
+  "n_runs": 10,
+  "batch_size": 128,
+  "lr": 0.0003,
+  "weight_decay": 1e-06,
+  "resplit": true,
+  "debug_mode": true,
+  "base_seed": 42
+}

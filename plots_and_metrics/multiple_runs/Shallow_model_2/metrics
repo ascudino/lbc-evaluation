@@ -1,0 +1,27 @@
+--- RESULTS MULTIPLE RUNS: shallow_model with 2 neurons ---
+
+=======================================================
+ COARSE SCAN METRICS — Repeated Runs: shallow2
+ Total valid runs: 10
+=======================================================
+Metric                    |       Mean |    Std Dev
+-------------------------------------------------------
+Est. Critical Temp (Tc)   |     2.3125 |     0.0000
+Coarse Scan Quality       |     1.6946 |     0.3901
+Isolation Score           |     7.9539 |     0.7680
+Number of Peaks           |       4.90 |       1.10
+Dynamic Range (%)         |    27.2878 |     4.5027
+=======================================================
+
+
+=======================================================
+ FINE SCAN METRICS — Repeated Runs: shallow2
+ Total valid runs: 10
+=======================================================
+Metric                    |       Mean |    Std Dev
+-------------------------------------------------------
+Est. Critical Temp (Tc)   |     2.3296 |     0.1044
+Curvature                 |  3822.8925 |  2257.5610
+Normalized Score          |    82.6791 |    41.6009
+Sigma Tc                  |     0.0275 |     0.0326
+=======================================================

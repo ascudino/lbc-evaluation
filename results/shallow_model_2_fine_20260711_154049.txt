@@ -1,0 +1,58 @@
+# ============================================================
+# Confusion Scheme — Results
+# Date and time: 2026-07-11 15:40:49
+# ============================================================
+#
+# --- Model Parameters ---
+# model:              shallow_model_2
+# optimizer:          Adam
+# learning_rate:      0.0003
+# weight_decay:       1e-06
+# batch_size:         128
+# loss:               BCEWithLogitsLoss
+# early_stopping:     patience=15
+#
+# --- Dataset Parameters ---
+# L:                  40
+# T_min:              0.4
+# T_max:              4.075
+# n_temperatures:     148
+# samples_per_T:      1000
+# total_samples:      148000
+# train_samples:      103600
+# val_samples:        22200
+# test_samples:       22200
+#
+# --- Confusion Scheme Parameters ---
+# scan:               fine
+# guess_Tc:           3.3125
+# fine_window:        0.3
+# n_confusion_points: 25
+#
+# --- Data ---
+# guess_Tc    accuracy(%)
+  3.0125      86.8362
+  3.0375      86.3936
+  3.0625      85.7478
+  3.0875      85.3775
+  3.1125      84.7859
+  3.1375      84.1582
+  3.1625      83.8060
+  3.1875      83.4899
+  3.2125      77.3031
+  3.2375      83.7337
+  3.2625      83.1918
+  3.2875      82.6138
+  3.3125      82.8486
+  3.3375      81.8506
+  3.3625      81.6926
+  3.3875      82.3564
+  3.4125      81.0874
+  3.4375      82.0809
+  3.4625      82.3970
+  3.4875      82.4874
+  3.5125      83.4402
+  3.5375      84.2666
+  3.5625      84.3298
+  3.5875      84.9440
+  3.6125      85.6395

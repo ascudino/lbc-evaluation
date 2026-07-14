@@ -1,0 +1,40 @@
+# ==========================================
+# Python and Cache
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==========================================
+# Jupyter Notebook
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+venv/
+env/
+.env/
+.venv/
+
+# ==========================================
+# OS and IDE Files
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ==========================================
+# PyTorch Checkpoints and Model Weights
+# ==========================================
+# Ignore temporary early stopping checkpoints generated during training
+.checkpoints/
+*.pt
+*.pth
+
+# Note: dataset/, sessions/, results/, and plots_and_metrics/
+# are NOT included here. We want Git to track the data, logs, 
+# and plots so they are easily accessible on GitHub.

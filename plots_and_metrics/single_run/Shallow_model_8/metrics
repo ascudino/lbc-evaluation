@@ -1,0 +1,27 @@
+--- RESULTS: shallow_model with 8 neurons ---
+
+==================================================
+ COARSE SCAN METRICS — Single Run: shallow_model_8
+==================================================
+Metric                    |           Value
+--------------------------------------------------
+Est. Critical Temp (Tc)   |          2.3125
+Coarse Scan Quality       |          5.4899
+Isolation Score           |         10.9798
+Number of Peaks           |               2
+Dynamic Range (%)         |         13.7148
+Left Valley Acc (%)       |         88.4167
+Right Valley Acc (%)      |         85.5807
+==================================================
+
+
+==================================================
+ FINE SCAN METRICS — Single Run: shallow_model_8
+==================================================
+Metric                    |           Value
+--------------------------------------------------
+Est. Critical Temp (Tc)   |          2.3090
+Curvature                 |        143.4435
+Normalized Score          |         18.4336
+Sigma Tc                  |          0.0835
+==================================================

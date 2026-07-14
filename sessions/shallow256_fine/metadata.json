@@ -1,0 +1,25 @@
+{
+  "scan": "fine",
+  "model_name": "shallow_model_256",
+  "L": 40,
+  "n_runs": 10,
+  "batch_size": 128,
+  "lr": 0.0003,
+  "weight_decay": 1e-06,
+  "resplit": true,
+  "debug_mode": true,
+  "base_seed": 42,
+  "fine_window": 0.3,
+  "coarse_Tc_values": [
+    2.3125,
+    2.3125,
+    2.3125,
+    2.2125000000000004,
+    2.3125,
+    2.3125,
+    2.3125,
+    2.3125,
+    2.3125,
+    2.3125
+  ]
+}
