@@ -36,12 +36,14 @@ To mathematically evaluate the network's adequacy in finding the transition, two
 
 **1. Coarse Scan Quality:**
 Evaluates the isolation of the central peak from background noise and penalizes the presence of ambiguous multiple peaks.
+
 $$
 \text{Coarse Scan Quality} = \frac{\text{Central peak prominence/Noise scale}}{\text{Number of significant peaks}}
 $$
 
 **2. "Fisher" Curvature:**
 Evaluates the precision and sharpness of the peak during the fine scan by calculating the second derivative of the locally fitted parabola.
+
 $$
 \kappa = -\frac{d^2 \text{Accuracy}}{d(T'_c) ^2}\Bigg|_{T'_c=T_c}
 $$
@@ -80,7 +82,7 @@ lbc-evaluation/
 ## Installation and Usage
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/ascudino/lbc-evaluation.git](https://github.com/ascudino/learning-by-confusion.git)
+git clone https://github.com/ascudino/lbc-evaluation.git
 cd lbc-evaluation
 
 # 2. Create and activate a virtual environment (optional but recommended)
